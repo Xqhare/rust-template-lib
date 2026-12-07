@@ -6,8 +6,9 @@ repository = "https://github.com/Xqhare/$NAME"
 authors = ["Xqhare"]
 license = "MIT"
 
+# ! REMEMBER !
+# If using Argos, keep the 'required' field up to date!
 [dependencies]
-
 # Uncomment the following lines to enable often used dependencies
 
 # Rusty Toolbox
@@ -34,5 +35,5 @@ nemesis = { git = "https://github.com/xqhare/nemesis.git" }
 # Time and date library (easily integrates with `XffValue`)
 # horae = { git = "https://github.com/xqhare/horae.git" }
 
-# Signal-handling library 
+# Signal-handling library
 # hades = { git = "https://github.com/xqhare/hades.git" }
