@@ -13,14 +13,14 @@ pub enum $NAMEError {
 impl std::error::Error for $NAMEError {
     fn source(&self) -> Option<&(dyn std::error::Error + 'static)> {
         match self {
-            SSCCError::Io(err) => Some(err),
+            $NAMEError::Io(err) => Some(err),
             _ => None,
         }
     }
 }
 
 impl From<$NAMEError> for NemesisError {
-    fn from(err: SSCCError, source: &str) -> Self {
+    fn from(err: $NAMEError, source: &str) -> Self {
         NemesisError::new(&format!("$NAME Error raised in: '{}'", source), err)
     }
 }
