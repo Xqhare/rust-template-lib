@@ -20,8 +20,8 @@ impl std::error::Error for $NAMEError {
 }
 
 impl From<$NAMEError> for NemesisError {
-    fn from(err: $NAMEError, source: &str) -> Self {
-        NemesisError::new(&format!("$NAME Error raised in: '{}'", source), err)
+    fn from(err: $NAMEError) -> Self {
+        NemesisError::new("$NAME Error raised", err)
     }
 }
 
