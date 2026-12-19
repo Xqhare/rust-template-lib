@@ -1,4 +1,6 @@
 #![cfg_attr(doc, doc = include_str!("../README.md"))]
+// Change the text below to a basic TLDR of the library.
+#![cfg_attr(not(doc), doc = "$NAME library.")]
 #![warn(missing_docs)]
 #![warn(clippy::pedantic)]
 #![warn(clippy::all)]
